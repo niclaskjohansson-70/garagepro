@@ -1,4 +1,4 @@
-const CACHE = "garagepro-v1";
+const CACHE = "garagepro-v2";
 
 self.addEventListener("install", event => {
   event.waitUntil(
